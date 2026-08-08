@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>510 Template — The Win</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Inter', -apple-system, system-ui, sans-serif;
+        }
+        body {
+            background: #0b0d15;
+            color: #e0e4f0;
+            padding: 2rem;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .sales-page {
+            max-width: 900px;
+            width: 100%;
+            background: #131720;
+            border-radius: 3rem;
+            padding: 3rem 2.5rem;
+            box-shadow: 0 30px 60px -10px rgba(0,0,0,0.9);
+            border: 1px solid #2a2f3e;
+        }
+        .badge {
+            background: #1f2533;
+            padding: 0.4rem 1.2rem;
+            border-radius: 40px;
+            font-size: 0.8rem;
+            border: 1px solid #3a4155;
+            color: #aab4d0;
+            display: inline-block;
+            margin-bottom: 1.5rem;
+        }
+        h1 {
+            font-size: 3rem;
+            font-weight: 700;
+            background: linear-gradient(135deg, #a78bfa, #60a5fa);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            line-height: 1.1;
+            margin-bottom: 1rem;
+        }
+        .subhead {
+            font-size: 1.3rem;
+            color: #a0abcf;
+            margin-bottom: 2rem;
+            line-height: 1.5;
+        }
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1.5rem;
+            margin: 2rem 0 2.5rem;
+        }
+        .feature-item {
+            background: #1a1f2b;
+            padding: 1.5rem;
+            border-radius: 1.5rem;
+            border: 1px solid #2d3445;
+        }
+        .feature-item h3 {
+            color: #a78bfa;
+            font-size: 1.2rem;
+            margin-bottom: 0.5rem;
+        }
+        .feature-item p {
+            color: #8a94b5;
+            font-size: 0.95rem;
+        }
+        .price-area {
+            background: #0f141e;
+            border-radius: 2rem;
+            padding: 2rem;
+            border: 1px solid #2d3445;
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            gap: 1.5rem;
+            margin-top: 1rem;
+        }
+        .price {
+            font-size: 2.8rem;
+            font-weight: 700;
+            color: #f0f4ff;
+        }
+        .price span {
+            font-size: 1.2rem;
+            font-weight: 400;
+            color: #6f7a9a;
+        }
+        .cta-button {
+            background: linear-gradient(135deg, #a78bfa, #60a5fa);
+            border: none;
+            padding: 1rem 2.5rem;
+            border-radius: 60px;
+            font-size: 1.2rem;
+            font-weight: 600;
+            color: #0b0d15;
+            cursor: pointer;
+            transition: 0.2s;
+            box-shadow: 0 8px 20px rgba(96, 165, 250, 0.3);
+            text-decoration: none;
+            display: inline-block;
+        }
+        .cta-button:hover {
+            transform: scale(1.03);
+            box-shadow: 0 12px 30px rgba(96, 165, 250, 0.5);
+        }
+        .footer-note {
+            margin-top: 2.5rem;
+            text-align: center;
+            color: #4f5a7a;
+            font-size: 0.9rem;
+            border-top: 1px solid #232a3a;
+            padding-top: 1.8rem;
+        }
+        .footer-note span {
+            color: #a78bfa;
+        }
+        @media (max-width: 600px) {
+            body { padding: 1rem; }
+            .sales-page { padding: 2rem 1.5rem; }
+            h1 { font-size: 2.2rem; }
+            .price-area { flex-direction: column; align-items: flex-start; }
+        }
+    </style>
+</head>
+<body>
+<div class="sales-page">
+    <div class="badge">⚡ The Win · Product</div>
+    <h1>The 510 Template</h1>
+    <p class="subhead">A complete, ready-to-use system built on Prometheus. Designed to automate, organize, and scale your ideas — effortlessly.</p>
+
+    <div class="features">
+        <div class="feature-item">
+            <h3>🧠 Smart Logic</h3>
+            <p>Built-in intelligence that adapts to your workflow.</p>
+        </div>
+        <div class="feature-item">
+            <h3>⚡ One-Click Deploy</h3>
+            <p>Instant setup. No coding required. Start using it immediately.</p>
+        </div>
+        <div class="feature-item">
+            <h3>🔐 Full Ownership</h3>
+            <p>You own it. No subscriptions. No hidden fees. Yours forever.</p>
+        </div>
+        <div class="feature-item">
+            <h3>📈 Scale Ready</h3>
+            <p>Built to grow with you — from solo use to enterprise power.</p>
+        </div>
+    </div>
+
+    <div class="price-area">
+        <div>
+            <div class="price">$47 <span>one-time</span></div>
+            <p style="color:#6f7a9a; margin-top: 0.3rem;">Lifetime access. No recurring fees.</p>
+        </div>
+        <a href="https://cash.app/$RabDigCre211" class="cta-button" target="_blank">Buy Now — Get Instant Access</a>
+    </div>
+
+    <div class="footer-note">
+        <span>✦</span> Built by us. Owned by you. Powered by Prometheus. <span>✦</span>
+    </div>
+</div>
+</body>
+</html>
